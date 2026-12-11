@@ -1,6 +1,6 @@
 <h1>Hi there, I'm Bogdan <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Hand%20gestures/Waving%20Hand.png" alt="Waving Hand" width="32" height="32" /></h1>
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Noto+Sans&weight=600&pause=1000&color=E43D82&width=435&height=30&lines=Frontend+Developer" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Noto+Sans&weight=600&pause=1000&color=E43D82&width=435&height=30&lines=Fullstack+Developer" alt="Typing SVG" />
 
 <h2>Stack 💻</h2>
 
